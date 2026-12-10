@@ -17,6 +17,7 @@ This is a curated list of useful extensions and add-ins for SQL Server Managemen
 | [Statistics Parser Extension](https://github.com/BrentOzarULTD/StatisticsParserExtension)       | Free       | Yes         |
 | [SQLExtended for SSMS](https://github.com/jamtheradar/SQLExtended)       | Free       | Yes         |
 | [Flank](https://github.com/flank-project/ssms-extension)     | Free       | Yes         |
+| [DaffyResults](https://github.com/TroBeeOne/DaffyResults)    | Free       | Yes         |
 |                                                              |            |             |
 | [SSMS Tool Pack](https://www.ssmstoolspack.com)              | Commercial | No          |
 | [SSMSBoost](https://www.ssmsboost.com)                       | Commercial | No          |
